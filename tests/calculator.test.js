@@ -2,7 +2,8 @@ const {
     add,
     subtract,
     multiply,
-    divide
+    divide,
+    square
 } = require("../src/calculator");
 
 test("adds 2 + 3 to equal 5", () => {
@@ -23,4 +24,8 @@ test("divides 20 ÷ 4 to equal 5", () => {
 
 test("dividing by zero returns Infinity", () => {
     expect(divide(10, 0)).toBe(Infinity);
+});
+
+test("square of 5 should be 25", () => {
+    expect(square(5)).toBe(25);
 });
