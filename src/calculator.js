@@ -14,9 +14,14 @@ function divide(a, b) {
     return a / b;
 }
 
+function square(number) {
+    return number * number;
+}
+
 module.exports = {
     add,
     subtract,
     multiply,
-    divide
+    divide,
+    square
 };
